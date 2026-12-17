@@ -42,7 +42,7 @@
         </dependency>
         <dependency>
             <groupId>org.json</groupId>
-            <version>20260814</version>
+            <version>20261213</version>
             <artifactId>json</artifactId>
         </dependency>
     </dependencies>
